@@ -11,6 +11,6 @@
 
 
 # You can find the full playbook under this link: 
-# [ANN RADAR Playbook](https://github.com/ANN-RADAR/ann-radar-prototype/blob/develop/The%20ANN%20RADAR%20Playbook_Final%20Version_Februar%202023_compressed.pdf)
+# [ANN RADAR Playbook](https://github.com/ANN-RADAR/ann-radar-prototype/blob/develop/The%20ANN%20RADAR%20Playbook_compressed.pdf)
 
 
